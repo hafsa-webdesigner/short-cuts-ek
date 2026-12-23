@@ -1,3 +1,4 @@
+/* MOBILE FRIENDLY SHORT CUTS E K */
 * {
     margin: 0;
     padding: 0;
@@ -12,101 +13,57 @@ body {
     background: #111;
     color: white;
     font-family: Arial, sans-serif;
+    overflow-x: hidden;
 }
 
-/* HEADER */
+img {
+    max-width: 100%;
+    height: auto;
+}
 
 header {
     background: #080808;
-    padding: 25px 8%;
+    padding: 22px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 15px;
 }
 
 .logo {
     color: #d4af37;
     font-size: 23px;
     font-weight: bold;
-    letter-spacing: 2px;
 }
 
 nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 22px;
+    gap: 18px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    transition: 0.3s;
 }
-
-nav a:hover {
-    color: #d4af37;
-}
-
-/* HERO */
 
 .hero {
-    min-height: 650px;
+    min-height: 600px;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 60px 20px;
-
-    background-image:
-        linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.65)),
-        url("./salon.png");
-
+    background-image: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.68)), url("./salon.png");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
-}
-
-.hero-content {
-    max-width: 750px;
-}
-
-.small-title {
-    color: #d4af37;
-    letter-spacing: 5px;
-    margin-bottom: 20px;
 }
 
 .hero h1 {
     color: #d4af37;
-    font-size: 65px;
-    margin-bottom: 20px;
+    font-size: clamp(35px, 6vw, 65px);
 }
-
-.hero p {
-    font-size: 19px;
-    margin-bottom: 30px;
-}
-
-.button,
-.booking-button {
-    display: inline-block;
-    background: #d4af37;
-    color: #111;
-    padding: 15px 30px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: .3s;
-}
-
-.button:hover,
-.booking-button:hover {
-    background: white;
-    transform: translateY(-3px);
-}
-
-/* GENERAL SECTIONS */
 
 section:not(.hero) {
     padding: 80px 8%;
@@ -118,187 +75,63 @@ h2 {
     margin-bottom: 30px;
 }
 
-/* ABOUT */
-
-.about {
-    background: linear-gradient(135deg, #111, #1d1a12, #111);
-    border-top: 1px solid #8c7025;
-    border-bottom: 1px solid #8c7025;
-}
-
-.about h2 {
-    font-size: 42px;
-    letter-spacing: 4px;
-    color: #e5c45b;
-}
-
-.about-text {
-    color: #e0e0e0;
-    font-size: 19px;
-    line-height: 2;
-    max-width: 750px;
-    margin: auto;
-}
-
-.about-highlight {
-    color: #d4af37;
-    margin-top: 35px;
-    font-weight: bold;
-    letter-spacing: 3px;
-}
-
-/* SERVICES */
-
-#services {
-    background: #0b0b0b;
-}
-
-#services h2 {
-    font-size: 38px;
-    letter-spacing: 3px;
-    margin-bottom: 45px;
-}
-
 .service-list {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    max-width: 1100px;
-    margin: auto;
 }
 
 .service-list div {
     background: #1c1c1c;
-    border: 1px solid #a8892c;
+    border: 1px solid #d4af37;
+    padding: 30px 18px;
     border-radius: 10px;
-    padding: 35px 20px;
-    transition: .3s;
-}
-
-.service-list div:hover {
-    background: #d4af37;
-    transform: translateY(-8px);
 }
 
 .service-list h3 {
     color: #d4af37;
-    font-size: 19px;
-    margin-bottom: 15px;
 }
-
-.service-list p {
-    color: #ccc;
-    font-size: 14px;
-}
-
-.service-list div:hover h3,
-.service-list div:hover p {
-    color: #111;
-}
-
-/* CONTACT */
-
-#contact {
-    background: #151515;
-    border-top: 1px solid #8c7025;
-}
-
-#contact h2 {
-    font-size: 40px;
-    letter-spacing: 4px;
-    color: #e5c45b;
-}
-
-#contact p {
-    color: #ccc;
-    font-size: 19px;
-    margin-bottom: 20px;
-}
-
-#contact p:first-of-type::before {
-    content: "📍 ";
-}
-
-#contact p:nth-of-type(2)::before {
-    content: "☎ ";
-}
-
-#contact a:not(.booking-button) {
-    color: #d4af37;
-    text-decoration: none;
-}
-
-.booking-button {
-    margin-top: 20px;
-    letter-spacing: 2px;
-}
-
-/* FOOTER */
 
 footer {
     background: #080808;
     color: #d4af37;
     text-align: center;
     padding: 25px;
-    font-size: 14px;
 }
-
-/* TABLET */
-
-@media (max-width: 900px) {
-    .service-list {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero h1 {
-        font-size: 50px;
-    }
-}
-
-/* MOBILE */
 
 @media (max-width: 600px) {
     header {
         flex-direction: column;
-        text-align: center;
+        padding: 20px 15px;
     }
 
     nav {
         justify-content: center;
-        gap: 15px;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
     }
 
     .hero {
-        min-height: 500px;
+        min-height: 480px;
+        padding: 50px 18px;
     }
 
     .hero h1 {
-        font-size: 38px;
+        font-size: 36px;
     }
 
-    .hero p {
-        font-size: 16px;
-    }
-
-    .about h2,
-    #services h2,
-    #contact h2 {
-        font-size: 27px;
-    }
-
-    .about-text {
-        font-size: 16px;
+    section:not(.hero) {
+        padding: 50px 18px;
     }
 
     .service-list {
         grid-template-columns: 1fr;
     }
 
-    section:not(.hero) {
-        padding: 60px 20px;
-    }
-
-    footer {
-        line-height: 1.8;
+    .service-list div {
+        padding: 22px 15px;
     }
 }
